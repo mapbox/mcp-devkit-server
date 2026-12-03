@@ -1,5 +1,7 @@
 ## Unreleased
 
+## 0.10.1 - 2026-12-03
+
 ### Bug Fixes
 
 - **VS Code: map previews no longer stay blank (#157).** The map preview and style comparison apps run Mapbox GL JS, which parses tiles in `blob:` workers. `blob:` was only in `workerDomains`, which isn't in the MCP Apps spec, and VS Code's CSP has no `worker-src`, so workers fall back to `script-src`, which it builds from `resourceDomains`. The workers were blocked and the map never loaded. `blob:` is now in `resourceDomains` too, as in mapbox/mcp-server#350.
