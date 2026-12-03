@@ -94,7 +94,7 @@ For quick access, you can use our hosted MCP endpoint:
 
 **Endpoint**: https://mcp-devkit.mapbox.com/mcp
 
-For detailed setup instructions for different clients and API usage, see the [Hosted MCP Server Guide](https://github.com/mapbox/mcp-server/blob/main/docs/hosted-mcp-guide.md). Note: This guide references the standard MCP endpoint - you'll need to update the endpoint URL to use the devkit endpoint above.
+For detailed setup instructions for different clients and API usage, see the [Hosted MCP Server Guide](https://github.com/mapbox/mcp-server/blob/main/servers/mcp-server/docs/hosted-mcp-guide.md). Note: This guide references the standard MCP endpoint - you'll need to update the endpoint URL to use the devkit endpoint above.
 
 ### Getting Your Mapbox Access Token
 
