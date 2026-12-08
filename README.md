@@ -1,5 +1,10 @@
 # Mapbox Developer MCP Server
 
+> [!IMPORTANT]
+> **This repo moved to [mapbox/mcp-server](https://github.com/mapbox/mcp-server/tree/main/servers/devkit), in `servers/devkit`.** It's archived and read-only. Open issues and pull requests there.
+>
+> Nothing changes for users: the npm package `@mapbox/mcp-devkit-server`, the MCP Registry entry and the hosted endpoint are the same. Releases come from the monorepo, starting with 0.10.2 (tag `mcp-devkit-server@v0.10.2`). The full history came along with its commit SHAs (mapbox/mcp-server#346).
+
 A Model Context Protocol (MCP) server that provides AI assistants with direct access to Mapbox developer APIs. This server enables AI models to interact with Mapbox services, helping developers build Mapbox applications more efficiently.
 
 > **Looking for Mapbox documentation access?** Use [mcp-docs-server](https://github.com/mapbox/mcp-docs-server) alongside this server — it provides AI assistants with access to Mapbox documentation, guides, and API references from docs.mapbox.com.
